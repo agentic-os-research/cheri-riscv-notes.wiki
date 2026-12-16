@@ -1,1 +1,56 @@
-Welcome to the cheri-riscv-notes wiki!
+<!-- GitHub-wiki landing page. In a GitHub wiki, this becomes the Home tab. -->
+# CHERI / CHERI-RISC-V Knowledge Base — Home
+
+Welcome. This wiki organizes the CHERI research and engineering landscape, with a deep
+focus on **CHERI-RISC-V**. It is built to be both a practical reference and the working
+corpus for an academic SoK / literature review.
+
+## Table of contents
+
+**Core**
+
+1. [Overview](00-Overview) — what CHERI is and why it matters.
+2. [Capability Foundations](01-Capability-Foundations) — the pre-CHERI lineage of
+   capability security.
+3. [CHERI Architecture](02-CHERI-Architecture) — the protection model, capabilities,
+   ISA versions, compression.
+4. [**CHERI-RISC-V**](03-CHERI-RISC-V) — **primary focus**: Sail model, cores, toolchain.
+5. [Software Stack](04-Software-Stack) — CheriBSD, LLVM, compartmentalization.
+6. [Formal Methods](05-Formal-Methods) — formal ISA specs and proofs.
+7. [Security Evaluation](06-Security-Evaluation) — evaluations, attacks, mitigations.
+8. [Hardware Implementations](07-Hardware-Implementations) — Morello, soft cores, FPGA.
+9. [Industry & Ecosystem](08-Industry-Ecosystem) — DSbD, CHERI Alliance, vendors.
+10. [CHERIoT (Embedded)](09-CHERIoT-Embedded) — the embedded/IoT branch.
+
+**Comparative & historical context**
+
+11. [Arm Morello & CHERI-Armv8-A](11-Arm-Morello) — Arm-CHERI deep dive; Morello-vs-RISC-V.
+12. [Capabilities in Practice](12-Capabilities-in-Practice) — fds, Capsicum, Plan 9, ocap,
+    seL4/Fuchsia; capabilities vs. ACLs.
+13. [Design Space & Related Mechanisms](13-Design-Space) — memory tagging (MTE/ADI), C3,
+    PAC, SFI, TEEs (peer), CFI, speculation.
+14. [Assurance & Access-Control Lineage](14-Assurance-Lineage) — Ware→TCSEC→Common Criteria;
+    MAC, type enforcement, RBAC; NCSC/NISSC.
+15. [Secure Hardware Architectures](15-Secure-Hardware-Lineage) — Burroughs, Multics rings, tagged
+    machines, System/38, iAPX 432; **why they didn't flourish**.
+
+**Reference**
+
+- [Glossary](10-Glossary) — terminology.
+- [Timeline](90-Timeline) — chronology of CHERI milestones.
+
+## Reference corpus
+
+- [Papers](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/references/papers.md) · [Talks & Videos](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/references/talks-videos.md) ·
+  [Blogs & Articles](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/references/blogs-articles.md) · [Repos & Tools](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/references/repos-tools.md) ·
+  [Specs & Standards](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/references/specs-standards.md) · [Theses & Books](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/references/theses-books.md)
+- [BibTeX master](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/references/references.bib)
+
+## For the SoK
+
+- [Draft paper](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/sok/draft.md) · [Outline](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/sok/outline.md) · [Taxonomy](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/sok/taxonomy.md) ·
+  [Research Questions](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/sok/research-questions.md) · [Gap Analysis](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/sok/gap-analysis.md) ·
+  [Related-Work Matrix](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/sok/related-work-matrix.md) · [Target Venues](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/sok/venues.md)
+
+---
+*Coverage status and the missing-documents list live in [`meta/status.md`](https://github.com/agentic-os-research/cheri-riscv-notes/blob/main/meta/status.md).*
